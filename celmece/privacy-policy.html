@@ -40,9 +40,10 @@ Yürürlük tarihi: 3 Aralık 2026 · Son güncelleme: 3 Aralık 2026</p>
 <h3>2.2 Analitik</h3>
 <p>Oyunun nasıl oynandığını anlamak, hataları düzeltmek ve zorluğu ayarlamak için Google Analytics for Firebase kullanırız. Kaydettiğimiz olaylar şunlardır:</p>
 <ul>
-  <li>Bölümün başlaması, bitmesi, yarıda bırakılması ve canların bitmesi: grup, bölüm, zorluk, yapılan hata sayısı, geçen süre.</li>
+  <li>Bölümün başlaması, bitmesi, yarıda bırakılması ve canların bitmesi: grup, bölüm, zorluk, yapılan hata sayısı, geçen süre. Bölüm sonu ödülünün ikiye katlanması ve bir grubun bütün bölümlerinin bitmesi.</li>
+  <li>Öğreticinin başlaması, bitmesi ya da atlanması (atlandıysa hangi adımda).</li>
   <li>Coin harcamaları ve mağazanın açılması.</li>
-  <li>Ekranın belirli bir boş alanına yapılan dokunuşlar; otomatik (bot) kurulumları ayırt etmek için.</li>
+  <li>Ekranın belirli bir boş alanına yapılan dokunuşlar; otomatik (bot) kurulumları ayırt etmek için. Bu dokunuşla birlikte cihazın ekran kartının adı ve üreticisi de gönderilir.</li>
   <li>İstenen ve izlenen reklamlar ile tamamlanan ya da tamamlanmayan satın almalar: hangi ürün olduğu.</li>
 </ul>
 <p>Ayrıca toplam bitirdiğiniz bölüm sayısı, son oynadığınız grup, beceri aralığınız ve "Reklamı Kaldır" ürününü alıp almadığınız analitikte oyuncu özelliği olarak tutulur.</p>
@@ -126,9 +127,10 @@ Effective date: 3 December 2026 · Last updated: 3 December 2026</p>
 <h3>2.2 Analytics</h3>
 <p>We use Google Analytics for Firebase to understand how the Game is played so we can fix problems and tune difficulty. The events we record are:</p>
 <ul>
-  <li>Level start, completion, quitting a level and running out of lives: group, level, difficulty, number of mistakes, time spent.</li>
+  <li>Level start, completion, quitting a level and running out of lives: group, level, difficulty, number of mistakes, time spent. Doubling the end-of-level reward and completing every level in a group.</li>
+  <li>Starting, finishing or skipping the tutorial (and, if skipped, at which step).</li>
   <li>Coin spending and opening the store.</li>
-  <li>Taps on a specific empty area of the screen, used to tell automated (bot) installs apart.</li>
+  <li>Taps on a specific empty area of the screen, used to tell automated (bot) installs apart. The device's graphics chip name and vendor are sent with these taps.</li>
   <li>Ads requested and watched, and purchases completed or not completed: which product it was.</li>
 </ul>
 <p>In addition, the total number of levels you have completed, the last group you played, your skill band and whether you own "Remove Ads" are kept as user properties in analytics.</p>
